@@ -16,6 +16,4 @@ HTML5 · CSS3 · Git/GitHub · Vercel
  
 ## Como executar
  
-Abra a pasta e dê dois cliques no arquivo `index.html`.
- 
-Não precisa instalar nada.
+O site já está no ar no link no inicio. Para rodar no seu computador, baixe o repositório e abra o arquivo `index.html` no navegador.
