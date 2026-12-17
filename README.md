@@ -12,7 +12,7 @@ Meu portfólio pessoal, criado durante o **Programa Trilhas**. Apresenta quem eu
  
 ## Tecnologias
  
-HTML5 · CSS3 · Git/GitHub · Vercel
+HTML5 · CSS · Git/GitHub · Vercel
  
 ## Como executar
  
