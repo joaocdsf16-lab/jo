@@ -2,7 +2,7 @@
  
 Meu portfólio pessoal, criado durante o **Programa Trilhas**. Apresenta quem eu sou, meus projetos e meus certificados.
  
-🔗 **Acesse:** [COLE-AQUI-O-LINK-DO-PORTFOLIO](COLE-AQUI-O-LINK-DO-PORTFOLIO)
+ **Acesse:** [https://jo-sand-two.vercel.app](https://jo-sand-two.vercel.app/)
  
 ## Funcionalidades
  
@@ -16,10 +16,6 @@ HTML5 · CSS3 · Git/GitHub · Vercel
  
 ## Como executar
  
-1. Baixe ou clone o repositório:
-   ```bash
-   git clone https://github.com/joaocdsf16-lab/jo.git
-   ```
-2. Abra a pasta e dê dois cliques no arquivo `index.html`.
+Abra a pasta e dê dois cliques no arquivo `index.html`.
  
 Não precisa instalar nada.
